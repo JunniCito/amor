@@ -1,0 +1,101 @@
+/* Fuente bonita y fondo romántico */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffd6e0, #ffeef5);
+  text-align: center;
+  color: #4a2c2a;
+  overflow: hidden;
+}
+
+body::after {
+  content: "💖";
+  position: absolute;
+  font-size: 2em;
+  animation: float 6s infinite;
+}
+
+@keyframes float {
+  0% {transform: translateY(0) translateX(0);}
+  50% {transform: translateY(-50px) translateX(50px);}
+  100% {transform: translateY(0) translateX(0);}
+}
+
+.container {
+  max-width: 600px;
+  padding: 30px;
+  background: #fffafc;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.2em;
+  color: #ff5a8c;
+  margin-bottom: 15px;
+  animation: zoom 1s ease-out;
+}
+
+@keyframes zoom {
+  from {transform: scale(0.7); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+.texto {
+  font-size: 1.1em;
+  margin: 20px 0;
+  line-height: 1.5em;
+}
+
+.botones, .juegos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+button {
+  background-color: #ff9ec7;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 1em;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff6f91;
+  transform: translateY(-3px) scale(1.05);
+}
+
+.btn-no {
+  background-color: #ffafaf;
+}
+
+.volver {
+  margin-top: 20px;
+  background-color: #f47ca8;
+}
+
+.qr {
+  width: 200px;
+  margin-top: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.mensaje-final {
+  font-style: italic;
+  color: #ff4081;
+  margin-top: 15px;
+}

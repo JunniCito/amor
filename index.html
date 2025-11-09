@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta de Junni 💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="carta">
+  <div class="container">
+    <h1>💌 Carta para ti 💌</h1>
+    <p class="texto">
+      Hola mi amor,<br><br>
+      Te preparé algo muy especial: juegos, retos y sorpresas hechos con todo mi ❤️.  
+      Cada desafío te acercará a la **gran sorpresa final** 💖<br><br>
+      ¿Aceptas jugar conmigo?
+    </p>
+
+    <div class="botones">
+      <button class="btn-si" onclick="window.location.href='juegos.html'">Sí quiero 💘</button>
+      <button id="btn-no" class="btn-no">No 😢</button>
+    </div>
+  </div>
+
+  <script>
+    const btnNo = document.getElementById('btn-no');
+    btnNo.addEventListener('mouseover', () => {
+      const x = Math.random() * (window.innerWidth - 150);
+      const y = Math.random() * (window.innerHeight - 50);
+      btnNo.style.position = "absolute";
+      btnNo.style.left = x + "px";
+      btnNo.style.top = y + "px";
+    });
+  </script>
+</body>
+</html>
